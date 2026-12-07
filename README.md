@@ -19,13 +19,13 @@ AI Agent 工程化 · LLM × 符号音乐 · 杭州
 
 ## 作品
 
-### CodeGraph Pilot
+### [CodeGraph Pilot](https://github.com/kuangxiaoc/code-graph-pilot)
 
-2025.11 — 至今 · Python · Neo4j · LangGraph · MCP
+2025.11 — 2026.12 · Python · mini-SWE-agent · MCP · Docker · SWE-bench
 
-基于 AST 静态分析与知识图谱的代码影响分析 Agent。Python `ast` → Neo4j 代码知识图谱，LangGraph 四阶段状态机（抽取 → 检索 → 生成 → 审查），以单一 MCP 工具对外暴露。
+面向真实 Python issue 修复任务的沙箱 Coding Agent Harness：统一 bash 与 MCP 工具编排，宿主机控制面与禁网 Docker 执行面分离，采集执行轨迹，并用独立验证容器跑官方测试。PPR 图检索是其中一个可插拔的 MCP 工具。
 
-218 个离线单测 · 幻觉率 3.6% · grounding recall 100%（n=30）
+12 个新任务 × 三臂 36/36 run 完成（bash 6/12 · one-hop 6/12 · PPR 7/12），累计 88 run / 21 个任务；小样本工程验证，已主动收敛范围。
 
 ### 建筑资料智能提取
 
