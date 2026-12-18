@@ -33,7 +33,7 @@ AI Agent 工程化 · LLM × 符号音乐 · 杭州
 
 Agent 开发实习。独立开发「分类 → 识别 → 校验 → 抽取 → 合并」五步流水线，Asyncio 并发 + 缓存 / 限流 / 重试 / 断点续跑，动态数据模型支持多类资料。
 
-### 音乐规则挖掘
+### [音乐规则挖掘](https://github.com/kuangxiaoc/music-agent)
 
 2026.05 · LLM-Agent · Tokenization · Verifier
 
